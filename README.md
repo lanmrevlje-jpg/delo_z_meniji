@@ -41,14 +41,13 @@ NavigationShowcaseApp/
 │       └── main/
 │           ├── java/
 │           │   └── .../
-│           │       ├── Album.kt
-│           │       ├── AlbumDb.kt
-│           │       ├── AlbumAdapter.kt
-│           │       ├── CollectionFragment.kt
-│           │       ├── MainActivity.kt
-│           │       ├── DetailActivity.kt
-│           │       ├── FormActivity.kt
-│           │       └── SettingsActivity.kt
+│           │       ├── Film.java
+│           │       ├── AlbumAdapter.java
+│           │       ├── CollectionFragment.java
+│           │       ├── MainActivity.java
+│           │       ├── DetailActivity.java
+│           │       ├── FormActivity.java
+│           │       └── SettingsActivity.java
 │           │
 │           ├── res/
 │           │   ├── layout/
