@@ -72,7 +72,7 @@ Aplikacija uporablja več načinov navigacije:
 - **DetailActivity** prikaže podrobnosti izbranega albuma.
 - **Intent** se uporablja za prehajanje med aktivnostmi in deljenje podatkov.
 
-##Slike
+## Slike
 
 <img width="205" height="430" alt="Meniji2" src="https://github.com/user-attachments/assets/ebc76849-bcbe-489d-b483-65c137187775" />
 <img width="205" height="430" alt="Meniji3" src="https://github.com/user-attachments/assets/ef278ee1-75cb-4a77-af0c-5cdc274e9b2b" />
